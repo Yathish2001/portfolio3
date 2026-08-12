@@ -1,0 +1,9 @@
+{
+  "name": "yathish-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Yathish Kumar B - Full-Stack MERN & AWS Cloud Specialist",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); if(!fs.existsSync('public')) fs.mkdirSync('public'); ['index.html','style.css','data.js','app.js','avatar.jpg','vercel.json'].forEach(f=>{if(fs.existsSync(f)) fs.copyFileSync(f, 'public/'+f);}); console.log('Successfully bundled static assets into public directory');\""
+  }
+}

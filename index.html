@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yathish Kumar B | Full-Stack MERN & AWS Cloud Specialist</title>
+  <meta name="description" content="Official Engineering Portfolio of Yathish Kumar B - MCA Graduate (90.11% Distinction), Full Stack MERN Developer, AWS Cloud & DevOps Practitioner, and IEEE Published AI Researcher.">
+  <meta name="keywords" content="Yathish Kumar B, Full Stack Developer, MERN Stack, React.js, AWS Cloud, DevOps, Jenkins, Mangalore, Codenovas">
+  <meta name="author" content="Yathish Kumar B">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="progressBar"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-logo">&lt;YKB /&gt;</span>
+        <span class="brand-name">Yathish Kumar B</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">Overview</a>
+        <a href="#skills" class="nav-link">Technical Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#research" class="nav-link">IEEE Paper</a>
+        <a href="#experience" class="nav-link">Internship & Education</a>
+        <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-mesh-grid"></div>
+    
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span> Fresher • Seeking Entry-Level Full Stack & Cloud Roles
+        </div>
+        
+        <h1 class="hero-title">
+          Hi, I'm <span class="text-gradient">Yathish Kumar B</span>
+        </h1>
+        
+        <div class="hero-typing-container">
+          <span class="typing-prefix">Specialized in </span>
+          <span class="typing-text" id="typingText"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-description" id="heroSummary">
+          High-performing MCA Graduate (90.11% Distinction) & Fresher specializing in building scalable MERN stack web applications, configuring AWS cloud infrastructure (EC2, S3), and orchestrating automated Jenkins CI/CD pipelines. Primary researcher for an IEEE-published paper on AI Chatbot systems.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Case Studies</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Contact Information</span>
+          </a>
+          <button class="btn btn-outline" id="resumeModalBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>View Executive Resume</span>
+          </button>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/Yathish2001" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/yathish-kumar-b-956237265" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="https://codenovas.in" target="_blank" rel="noopener" aria-label="Website">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </a>
+          <a href="mailto:yathishkumarb2001@gmail.com" aria-label="Email">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Cards -->
+      <div class="hero-stats-grid" id="statsGrid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Candidate Summary</span>
+        <h2 class="section-title">Core Engineering Competencies</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass-card glow-border">
+          <div class="about-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          </div>
+          <h3>Full Stack MERN Engineering</h3>
+          <p>Proficient in building asynchronous RESTful services with Node.js & Express, crafting stateful dynamic UIs in React.js, and modeling MongoDB database documents.</p>
+        </div>
+
+        <div class="about-card glass-card glow-border">
+          <div class="about-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>AWS & DevOps Pipelines</h3>
+          <p>Practical internship experience in configuring AWS EC2 instances, S3 static web hosting buckets, and building continuous integration automation with Jenkins & GitHub webhooks.</p>
+        </div>
+
+        <div class="about-card glass-card glow-border">
+          <div class="about-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+          <h3>IEEE Published Research</h3>
+          <p>Primary author of published research analyzing MERN chatbot architecture, session queue handling, and message latency metrics accepted into IEEE conference proceedings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Core Capabilities</span>
+        <h2 class="section-title">Technical Skill Architecture</h2>
+      </div>
+
+      <!-- Category Filter Bar -->
+      <div class="skills-view-controls">
+        <button class="skill-category-btn active" data-cat="all">All Skills Grid</button>
+        <button class="skill-category-btn" data-cat="frontend">Frontend Stack</button>
+        <button class="skill-category-btn" data-cat="backend">Backend & Databases</button>
+        <button class="skill-category-btn" data-cat="cloudDevops">Cloud & DevOps</button>
+        <button class="skill-category-btn" data-cat="tools">Developer Tools</button>
+      </div>
+
+      <!-- Modern Cyber Skill Cards Grid -->
+      <div class="skills-cyber-grid" id="skillsCyberGrid">
+        <!-- Rendered dynamically via app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Portfolio</span>
+        <h2 class="section-title">Featured Case Studies & Work</h2>
+      </div>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="mern-ai">MCA Major Project</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack Apps</button>
+        <button class="filter-btn" data-filter="devops">Cloud & DevOps</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- IEEE Research Spotlight Section -->
+  <section class="section research-section" id="research">
+    <div class="container">
+      <div class="research-banner glass-card glow-border">
+        <div class="research-badge">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+          <span>MCA Major Project • IEEE Published Paper</span>
+        </div>
+
+        <div class="research-content">
+          <h2 class="research-title" id="pubTitle">"AI Chatbot using MERN Stack"</h2>
+          <p class="research-meta">MCA Final Year Major Project | Published in <strong>IEEE Conference Proceedings</strong> | Authored by Yathish Kumar B</p>
+          <p class="research-desc" id="pubSummary">
+            Research paper covering architectural design, session queue handling, persistent conversation storage, and latency analysis of a real-time conversational agent constructed with MongoDB, Express.js, React.js, and Node.js.
+          </p>
+
+          <div class="research-highlights" id="pubHighlights">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div class="research-actions">
+            <button class="btn btn-primary" id="viewPaperBtn">
+              <span>View Publication Citation & Scope</span>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Section -->
+  <section class="section timeline-section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Track Record</span>
+        <h2 class="section-title">Internship & Academic Qualifications</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- Experience Timeline -->
+        <div class="timeline-col">
+          <h3 class="timeline-col-title">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            Cloud Internship & Web Initiative
+          </h3>
+          <div class="timeline-list" id="experienceList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="timeline-col">
+          <h3 class="timeline-col-title">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            Academic Track Record
+          </h3>
+          <div class="timeline-list" id="educationList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Languages -->
+  <section class="section info-section">
+    <div class="container">
+      <div class="info-grid">
+        <!-- Certifications -->
+        <div class="glass-card cert-card glow-border">
+          <h3 class="info-card-title">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            Certifications & IEEE Research
+          </h3>
+          <div class="cert-list" id="certList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+
+        <!-- Languages & Location -->
+        <div class="glass-card lang-card glow-border">
+          <h3 class="info-card-title">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            Languages & Base Location
+          </h3>
+          <div class="location-badge">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Based in Mangalore, Karnataka, India</span>
+          </div>
+          <div class="lang-grid" id="langList">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Direct Professional Communication</h2>
+      </div>
+
+      <div class="contact-card-full glass-card glow-border">
+        <div class="contact-info-full">
+          <h3>Contact Details</h3>
+          <p>Feel free to reach out directly regarding entry-level Full Stack, MERN, or Cloud Developer roles.</p>
+
+          <div class="contact-details-grid">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email Address</span>
+                <div class="contact-value-group">
+                  <a href="mailto:yathishkumarb2001@gmail.com" class="contact-val">yathishkumarb2001@gmail.com</a>
+                  <button class="copy-btn" data-copy="yathishkumarb2001@gmail.com" title="Copy email">Copy Email</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone / WhatsApp</span>
+                <div class="contact-value-group">
+                  <a href="tel:+918277196084" class="contact-val">+91 8277196084</a>
+                  <button class="copy-btn" data-copy="+918277196084" title="Copy phone">Copy Phone</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn Profile</span>
+                <a href="https://linkedin.com/in/yathish-kumar-b-956237265" target="_blank" rel="noopener" class="contact-val">linkedin.com/in/yathish-kumar-b-956237265</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub Repository</span>
+                <a href="https://github.com/Yathish2001" target="_blank" rel="noopener" class="contact-val">github.com/Yathish2001</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <div>
+                <span class="contact-label">Personal Web Initiative</span>
+                <a href="https://codenovas.in" target="_blank" rel="noopener" class="contact-val">codenovas.in</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-val">Mangalore, Karnataka, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 <strong>Yathish Kumar B</strong> (Fresher • Full Stack & AWS Cloud Developer).</p>
+      <div class="footer-links">
+        <a href="https://github.com/Yathish2001" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yathish-kumar-b-956237265" target="_blank">LinkedIn</a>
+        <a href="https://codenovas.in" target="_blank">Codenovas.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-card glass-card glow-border">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-header">
+        <span class="badge" id="modalBadge">Case Study</span>
+        <h3 id="modalTitle">Project Architecture & Details</h3>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume CV Modal -->
+  <div class="modal-backdrop" id="resumeModal">
+    <div class="modal-card glass-card resume-modal-card glow-border">
+      <button class="modal-close" id="resumeModalClose">&times;</button>
+      <div class="modal-header">
+        <span class="badge">Curriculum Vitae</span>
+        <h3>Yathish Kumar B — Executive Overview</h3>
+      </div>
+      <div class="modal-body resume-modal-body" id="resumeModalContent">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
